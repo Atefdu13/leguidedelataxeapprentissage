@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leguidedelataxeapprentissage.fr/sitemap.xml
