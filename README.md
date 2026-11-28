@@ -25,8 +25,7 @@ Chaque page est autonome : même en-tête, même menu, même pied de page, et `s
 ## Infra
 
 - Domaine : `leguidedelataxeapprentissage.fr` (fichier `CNAME`).
-- Hébergement : site statique. Hébergement réel : pas vérifié.
-- Mesure d'audience : les pages contiennent un emplacement Google Analytics avec un identifiant d'exemple (`G-XXXXXXXXXX`), à remplacer pour qu'il mesure quoi que ce soit.
+- Hébergement : site statique, prévu pour GitHub Pages depuis la branche `main` (d'après le dépôt). Pas vérifié en ligne.
 - Aucune tâche planifiée.
 
 ## Lancer en local
@@ -42,7 +41,6 @@ Après l'ajout ou le retrait d'une page, mettre à jour `sitemap.xml` et le menu
 ## Ce qu'il faut hors du dépôt
 
 - Le réglage du nom de domaine chez le registraire.
-- Un identifiant Google Analytics réel si la mesure d'audience est voulue.
 - Aucune variable d'environnement.
 
 ## Où lire la suite
